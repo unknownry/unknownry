@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T17:00:00Z",
+  "title": "Design System: unknownry",
+  "extensions": {
+    "colorMeta": {
+      "storm-ink": { "role": "primary", "displayName": "Storm Ink", "canonical": "#0a0a0a", "tonalRamp": ["#0a0a0a", "#22262b", "#3d434a", "#59636e", "#7d848c", "#a3a9b1", "#d0d4d9", "#f0f2f4"] },
+      "silver-flash": { "role": "neutral", "displayName": "Silver Flash", "canonical": "#a3a9b1", "tonalRamp": ["#0a0a0a", "#22262b", "#3d434a", "#59636e", "#7d848c", "#a3a9b1", "#d0d4d9", "#f0f2f4"] },
+      "rain-gray": { "role": "neutral", "displayName": "Rain Gray", "canonical": "#8e949b", "tonalRamp": ["#0a0a0a", "#22262b", "#3d434a", "#59636e", "#8e949b", "#a3a9b1", "#d0d4d9", "#f0f2f4"] },
+      "fit-gray": { "role": "neutral", "displayName": "Fit Gray", "canonical": "#7d848c", "tonalRamp": ["#0a0a0a", "#22262b", "#3d434a", "#59636e", "#7d848c", "#a3a9b1", "#d0d4d9", "#f0f2f4"] },
+      "mist": { "role": "neutral", "displayName": "Mist", "canonical": "#e6e8eb", "tonalRamp": ["#0a0a0a", "#22262b", "#3d434a", "#59636e", "#7d848c", "#a3a9b1", "#e6e8eb", "#f0f2f4"] },
+      "label-slate": { "role": "neutral", "displayName": "Label Slate", "canonical": "#59636e", "tonalRamp": ["#0a0a0a", "#22262b", "#3d434a", "#59636e", "#7d848c", "#a3a9b1", "#d0d4d9", "#f0f2f4"] },
+      "paper-ground": { "role": "neutral", "displayName": "Paper Ground", "canonical": "#ffffff", "tonalRamp": ["#0a0a0a", "#22262b", "#3d434a", "#59636e", "#7d848c", "#a3a9b1", "#d0d4d9", "#ffffff"] },
+      "grid-dot": { "role": "neutral", "displayName": "Grid Dot", "canonical": "#d0d4d9", "tonalRamp": ["#0a0a0a", "#22262b", "#3d434a", "#59636e", "#7d848c", "#a3a9b1", "#d0d4d9", "#f0f2f4"] },
+      "storm-ink-dark": { "role": "primary", "displayName": "Storm Ink (dark)", "canonical": "#f0f2f4", "tonalRamp": ["#0d1117", "#2a3038", "#30363d", "#6e7681", "#7d8590", "#9198a1", "#a2a9b1", "#f0f2f4"] },
+      "silver-flash-dark": { "role": "neutral", "displayName": "Silver Flash (dark)", "canonical": "#7d8590", "tonalRamp": ["#0d1117", "#2a3038", "#30363d", "#6e7681", "#7d8590", "#9198a1", "#a2a9b1", "#f0f2f4"] },
+      "rain-gray-dark": { "role": "neutral", "displayName": "Rain Gray (dark)", "canonical": "#6e7681", "tonalRamp": ["#0d1117", "#2a3038", "#30363d", "#6e7681", "#7d8590", "#9198a1", "#a2a9b1", "#f0f2f4"] },
+      "fit-gray-dark": { "role": "neutral", "displayName": "Fit Gray (dark)", "canonical": "#a2a9b1", "tonalRamp": ["#0d1117", "#2a3038", "#30363d", "#6e7681", "#7d8590", "#9198a1", "#a2a9b1", "#f0f2f4"] },
+      "mist-dark": { "role": "neutral", "displayName": "Mist (dark)", "canonical": "#2a3038", "tonalRamp": ["#0d1117", "#2a3038", "#30363d", "#6e7681", "#7d8590", "#9198a1", "#a2a9b1", "#f0f2f4"] },
+      "label-slate-dark": { "role": "neutral", "displayName": "Label Slate (dark)", "canonical": "#9198a1", "tonalRamp": ["#0d1117", "#2a3038", "#30363d", "#6e7681", "#7d8590", "#9198a1", "#a2a9b1", "#f0f2f4"] },
+      "night-ground": { "role": "neutral", "displayName": "Night Ground", "canonical": "#0d1117", "tonalRamp": ["#0d1117", "#2a3038", "#30363d", "#6e7681", "#7d8590", "#9198a1", "#a2a9b1", "#f0f2f4"] },
+      "grid-dot-dark": { "role": "neutral", "displayName": "Grid Dot (dark)", "canonical": "#30363d", "tonalRamp": ["#0d1117", "#2a3038", "#30363d", "#6e7681", "#7d8590", "#9198a1", "#a2a9b1", "#f0f2f4"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "CLOUD only; Anton outlined to paths and fitted to width." },
+      "headline": { "displayName": "Headline", "purpose": "The name, bottom-left of the header; Anton outlined and fitted to width." },
+      "title": { "displayName": "Title", "purpose": "Stack words and the LINKEDIN slab label; Anton outlined, 34px desktop, 30px phone and slab." },
+      "label": { "displayName": "Label", "purpose": "The single uppercase fact row under the name; system sans 600, tracked 0.16em, 21px on the phone header." },
+      "caption": { "displayName": "Caption", "purpose": "Contribution total under the grid; system sans 400, sentence case." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "ease-storm-out", "value": "cubic-bezier(.16,1,.3,1)", "purpose": "Letters flying from CLOUD's strokes to their place, and the erosion of CLOUD's lower band." },
+      { "name": "ease-curve-draw", "value": "cubic-bezier(.65,0,.35,1)", "purpose": "The fitted curve drawing through the landed points." },
+      { "name": "erode", "value": "0.9s, staggered 0.2s to 1.2s", "purpose": "Cover columns scale to zero so CLOUD visibly loses its lower edge." },
+      { "name": "fly", "value": "1.1s to 2.0s, delays 0.35s to 1.65s; landed digits 1.7s, delays 1.0s to 1.9s", "purpose": "Each letter travels stroke, midpoint, destination; opacity in by 12%." },
+      { "name": "draw", "value": "1.4s at 2.7s", "purpose": "Stroke-dashoffset reveal of the fitted curve once the points have landed." },
+      { "name": "reduced-motion", "value": "prefers-reduced-motion: reduce", "purpose": "All animation off; the settled state is shown." }
+    ],
+    "breakpoints": [
+      { "name": "phone", "value": "max-width: 600px" },
+      { "name": "header-wide", "value": "viewBox 1200 x 650" },
+      { "name": "header-narrow", "value": "viewBox 600 x 720" }
+    ]
+  },
+  "components": [
+    {
+      "name": "LinkedIn Slab",
+      "kind": "button",
+      "refersTo": "linkedin-slab",
+      "description": "The page's one action: a square ink slab with knocked-out label and arrow, its right edge eroding into letters. Shipped as an outlined SVG; this preview uses live type.",
+      "html": "<a class=\"ds-slab\" href=\"#\"><span class=\"ds-slab-label\">LINKEDIN</span><svg class=\"ds-slab-arrow\" viewBox=\"0 0 18 18\" width=\"18\" height=\"18\"><path d=\"M0 18L18 0M5 0H18V13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.2\" stroke-linecap=\"square\"/></svg><span class=\"ds-slab-debris\">C 0 L 9 A</span></a>",
+      "css": ".ds-slab { display: inline-flex; align-items: center; gap: 22px; height: 64px; padding: 0 30px 0 28px; background: #0a0a0a; color: #ffffff; text-decoration: none; border-radius: 0; position: relative; } .ds-slab-label { font-family: Anton, Impact, 'Arial Narrow', sans-serif; font-size: 30px; line-height: 1; } .ds-slab-debris { position: absolute; left: 100%; top: 50%; transform: translateY(-50%); padding-left: 6px; font-family: Anton, Impact, sans-serif; font-size: 10px; color: #8e949b; letter-spacing: 3px; } .ds-slab:hover .ds-slab-arrow { transform: translate(2px, -2px); } .ds-slab-arrow { transition: transform .3s cubic-bezier(.16,1,.3,1); } .ds-slab:focus-visible { outline: 2px solid #0a0a0a; outline-offset: 3px; }"
+    },
+    {
+      "name": "Stack Strip",
+      "kind": "chip",
+      "refersTo": "stack-word",
+      "description": "Tool names as condensed ink words split by silver slashes.",
+      "html": "<div class=\"ds-stack\"><span>PYTHON</span><i>/</i><span>TORCH</span><i>/</i><span>PANDAS</span><i>/</i><span>NUMPY</span><i>/</i><span>AWS</span><i>/</i><span>SHELL</span></div>",
+      "css": ".ds-stack { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 14px; font-family: Anton, Impact, 'Arial Narrow', sans-serif; font-size: 34px; line-height: 1.3; color: #0a0a0a; } .ds-stack i { font-style: normal; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 300; color: #a3a9b1; }"
+    },
+    {
+      "name": "Name and Label Row",
+      "kind": "custom",
+      "refersTo": "label-row",
+      "description": "The outlined name with the single tracked fact row beneath it.",
+      "html": "<div class=\"ds-name\"><div class=\"ds-name-head\">ZAKARIYAE HEDDAD</div><div class=\"ds-name-label\">DATA SCIENCE &amp; CLOUD COMPUTING &middot; ENSAO, OUJDA &middot; YEAR 3</div></div>",
+      "css": ".ds-name-head { font-family: Anton, Impact, 'Arial Narrow', sans-serif; font-size: 56px; line-height: 1; color: #0a0a0a; } .ds-name-label { margin-top: 14px; font: 600 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: 0.16em; color: #59636e; }"
+    },
+    {
+      "name": "Contribution Cells",
+      "kind": "custom",
+      "refersTo": "grid-caption",
+      "description": "Each day is a digit sized and toned by quartile; empty days are a faint dot; total in a caption beneath.",
+      "html": "<div class=\"ds-grid\"><b class=\"q0\">&middot;</b><b class=\"q1\">1</b><b class=\"q0\">&middot;</b><b class=\"q2\">2</b><b class=\"q3\">4</b><b class=\"q4\">9</b><b class=\"q0\">&middot;</b></div><div class=\"ds-grid-cap\">181 contributions in the last year</div>",
+      "css": ".ds-grid { display: flex; } .ds-grid b { width: 15px; height: 15px; display: inline-flex; align-items: center; justify-content: center; font-family: Anton, Impact, sans-serif; font-weight: 400; line-height: 1; } .ds-grid .q0 { color: #d0d4d9; font-size: 10px; } .ds-grid .q1 { color: #a3a9b1; font-size: 9px; } .ds-grid .q2 { color: #7d848c; font-size: 11px; } .ds-grid .q3 { color: #0a0a0a; font-size: 13px; } .ds-grid .q4 { color: #0a0a0a; font-size: 15.5px; } .ds-grid-cap { margin-top: 10px; font: 400 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; color: #59636e; }"
+    },
+    {
+      "name": "Fitted Curve",
+      "kind": "custom",
+      "refersTo": "fit-gray",
+      "description": "Letter-digit scatter points with the fitted curve drawn through them in its own mid-gray, over a single mist axis.",
+      "html": "<svg class=\"ds-fit\" viewBox=\"0 0 300 110\" width=\"300\" height=\"110\"><line x1=\"0\" x2=\"300\" y1=\"104\" y2=\"104\" stroke=\"#e6e8eb\" stroke-width=\"1.5\"/><g font-family=\"Anton, Impact, sans-serif\" font-size=\"16\" fill=\"#0a0a0a\"><text x=\"10\" y=\"80\">3</text><text x=\"60\" y=\"76\">7</text><text x=\"115\" y=\"58\">2</text><text x=\"150\" y=\"40\">9</text><text x=\"200\" y=\"24\">5</text><text x=\"270\" y=\"18\">1</text></g><path class=\"ds-fit-line\" d=\"M0 76 C100 76 120 70 150 45 S220 14 300 14\" fill=\"none\" stroke=\"#7d848c\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+      "css": ".ds-fit-line { stroke-dasharray: 400; stroke-dashoffset: 400; animation: ds-draw 1.4s .3s cubic-bezier(.65,0,.35,1) forwards; } @keyframes ds-draw { to { stroke-dashoffset: 0; } } @media (prefers-reduced-motion: reduce) { .ds-fit-line { animation: none; stroke-dashoffset: 0; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Alphabet Storm",
+    "overview": "The system is one heavy word breaking apart under its own weight. CLOUD stands as a monumental black mass; its lower edge erodes into a rain of small letters that ride a single wind path down and to the right, then land as the 64 points of a scatter plot with a fitted curve through them. Everything else on the page is made from the same matter: the LinkedIn action is a slab of the same ink whose right edge crumbles the same way, the stack is a row of the same condensed words, and the contribution strip draws each day as a digit.\n\nIt is a monochrome, print-weight world on paper white, inverted onto GitHub's near-black in dark mode. Density is high where the storm is and empty everywhere else; the page has no boxes, no cards, no ornament that is not a letter. Motion carries the story once on load and then the page is still.\n\nEvery surface ships as an SVG image inside GitHub markdown, so the system is shaped by that medium: display type is outlined to paths, labels use the system sans stack, animation is CSS inside the SVG, and scheme and width are chosen by <picture> media.",
+    "keyCharacteristics": [
+      "One display face (Anton), always outlined, always uppercase, fitted to a measured width.",
+      "No hue. Ink, three grays and a ground, mirrored for dark mode.",
+      "Letters are the only particles: erosion, rain, scatter points, slab debris and contribution cells are all glyphs.",
+      "A strict tone order for anything in transit: ink at the break, silver mid-fall, rain gray when spent.",
+      "Square edges everywhere; no radius, no shadow, no container."
+    ],
+    "rules": [
+      { "name": "The Ink-Silver-Rain Rule", "body": "A letter in transit changes tone in one direction only: ink while it is still part of the word, silver while it falls, rain gray once spent. Rain is layered back to front in that order (rain, then silver, then ink), so the freshest letters sit on top.", "section": "colors" },
+      { "name": "The Fitted Curve Exception", "body": "The curve is the one line that must read at GitHub column scale, so it does not use silver. It takes its own mid-gray, Fit Gray, darker than silver in light mode and lighter than silver in dark mode.", "section": "colors" },
+      { "name": "The No Hue Rule", "body": "Nothing on the profile carries colour. Emphasis comes from weight, size and tone order.", "section": "colors" },
+      { "name": "The Outlined Display Rule", "body": "Display type never ships as live text. SVGs shown through <img> cannot load fonts, so every Anton word is converted to paths at build time; only labels and captions use live text, and only in the system stack.", "section": "typography" },
+      { "name": "The Fit-to-Width Rule", "body": "Display and headline words are sized by the width they must fill, measured from the font's advance widths, so they meet the column edges exactly.", "section": "typography" },
+      { "name": "The Paper Rule", "body": "Depth is ink on paper. If something needs to stand out, it gets heavier or darker, never lifted.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do set every display word in Anton, outlined to paths, uppercase, fitted to a measured width.",
+      "Do keep the tone order ink, then silver, then rain gray for anything breaking up or in flight.",
+      "Do draw the fitted curve in Fit Gray (#7d848c light, #a2a9b1 dark), never silver.",
+      "Do make particles out of letters and digits, placed with <use> from one glyph set in <defs>.",
+      "Do ship every image in light and dark, and a phone variant wherever the layout changes, switched by <picture> with prefers-color-scheme and max-width: 600px.",
+      "Do give every animation a reduced-motion fallback that shows the settled state.",
+      "Do seed all randomness so builds are reproducible."
+    ],
+    "donts": [
+      "Don't introduce hue: no accent colour, no tinted gray beyond the cool neutrals listed.",
+      "Don't use web fonts or live display text in an SVG; GitHub's <img> will not load them.",
+      "Don't add badge rows, stats cards or terminal costume.",
+      "Don't add radius, shadows, borders or boxed containers.",
+      "Don't let silver carry a line that must be read at column scale."
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "unknownry-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/header.mjs"
+  },
+  "devDependencies": {
+    "opentype.js": "^1.3.4"
+  }
+}
