@@ -14,7 +14,7 @@
   </picture>
 </a>
 
-3rd-year engineering student at École Nationale des Sciences Appliquées d'Oujda. Skilled enough.
+3rd-year engineering student at École Nationale des Sciences Appliquées d'Oujda.
 
 <br>
 
