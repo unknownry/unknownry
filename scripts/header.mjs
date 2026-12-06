@@ -87,4 +87,24 @@ mkdirSync(new URL("../assets/", import.meta.url), { recursive: true });
 for (const [name, c] of Object.entries(themes)) {
   writeFileSync(new URL(`../assets/header-${name}.svg`, import.meta.url), svg(c));
 }
-console.log("wrote assets/header-dark.svg, assets/header-light.svg");
+// link buttons, same look as the header
+function button(c, label) {
+  const w = 34 + label.length * 9.6 + 30;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} 40" width="${w}" height="40" role="img" aria-label="${label}">
+<style>
+  .b { fill: none; stroke: ${c.faint}; }
+  .t { font: 400 15px ${mono}; fill: ${c.fg}; letter-spacing: 0.5px; }
+  .a { fill: ${c.accent}; }
+</style>
+<rect class="b" x="0.5" y="0.5" width="${w - 1}" height="39" rx="6" />
+<rect class="a" x="16" y="17" width="6" height="6" />
+<text class="t" x="34" y="25">${label}<tspan class="a"> ↗</tspan></text>
+</svg>
+`;
+}
+
+for (const [name, c] of Object.entries(themes)) {
+  writeFileSync(new URL(`../assets/linkedin-${name}.svg`, import.meta.url), button(c, "linkedin"));
+}
+
+console.log("wrote header and linkedin svgs (dark, light)");

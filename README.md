@@ -10,4 +10,30 @@
 
 Skilled enough.
 
-Something's charging.
+<a href="https://www.linkedin.com/in/zakariyae-heddad-704626405/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/linkedin-light.svg">
+    <img alt="LinkedIn" src="assets/linkedin-dark.svg" height="40">
+  </picture>
+</a>
+
+---
+
+#### now
+
+```text
+> studying     engineering, year 3
+> thinking     data, clouds, and the space between
+> charging     something. 99%
+```
+
+#### on the grid
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/unknownry/unknownry/output/grid-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/unknownry/unknownry/output/grid-light.svg">
+  <img alt="Contribution graph, animated" src="https://raw.githubusercontent.com/unknownry/unknownry/output/grid-dark.svg">
+</picture>
+
+<sub>contributions, eaten daily.</sub>
