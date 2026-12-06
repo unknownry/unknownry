@@ -1,40 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 561 36" width="561" height="36" role="img" aria-label="stack: python, torch, pandas, numpy, aws, shell">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 526 32" width="526" height="32" role="img" aria-label="stack: python, torch, pandas, numpy, aws, shell">
 <style>
-  .b { fill: none; stroke: #30363d; }
+  .b { fill: #5eead414; }
   .t { font: 400 14px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #e6edf3; letter-spacing: 0.5px; }
   .a { fill: #5eead4; }
   .fade { opacity: 0; animation: in .6s cubic-bezier(.16,1,.3,1) forwards; }
   @keyframes in { to { opacity: 1; } }
   @media (prefers-reduced-motion: reduce) { .fade { animation: none; opacity: 1; } }
 </style>
-<g class="fade" style="animation-delay:0.00s" transform="translate(0.5 0.5)">
-  <rect class="b" width="93.6" height="35" rx="6" />
-  <rect class="a" x="14" y="15" width="5" height="5" />
-  <text class="t" x="28" y="22.5">python</text>
+<g class="fade" style="animation-delay:0.00s" transform="translate(0.0 0)">
+  <rect class="b" width="89.6" height="32" rx="6" />
+  <rect class="a" x="12" y="13.5" width="5" height="5" />
+  <text class="t" x="26" y="20.5">python</text>
 </g>
-<g class="fade" style="animation-delay:0.08s" transform="translate(104.1 0.5)">
-  <rect class="b" width="85.0" height="35" rx="6" />
-  <rect class="a" x="14" y="15" width="5" height="5" />
-  <text class="t" x="28" y="22.5">torch</text>
+<g class="fade" style="animation-delay:0.08s" transform="translate(97.6 0)">
+  <rect class="b" width="81.0" height="32" rx="6" />
+  <rect class="a" x="12" y="13.5" width="5" height="5" />
+  <text class="t" x="26" y="20.5">torch</text>
 </g>
-<g class="fade" style="animation-delay:0.16s" transform="translate(199.1 0.5)">
-  <rect class="b" width="93.6" height="35" rx="6" />
-  <rect class="a" x="14" y="15" width="5" height="5" />
-  <text class="t" x="28" y="22.5">pandas</text>
+<g class="fade" style="animation-delay:0.16s" transform="translate(186.6 0)">
+  <rect class="b" width="89.6" height="32" rx="6" />
+  <rect class="a" x="12" y="13.5" width="5" height="5" />
+  <text class="t" x="26" y="20.5">pandas</text>
 </g>
-<g class="fade" style="animation-delay:0.24s" transform="translate(302.7 0.5)">
-  <rect class="b" width="85.0" height="35" rx="6" />
-  <rect class="a" x="14" y="15" width="5" height="5" />
-  <text class="t" x="28" y="22.5">numpy</text>
+<g class="fade" style="animation-delay:0.24s" transform="translate(284.2 0)">
+  <rect class="b" width="81.0" height="32" rx="6" />
+  <rect class="a" x="12" y="13.5" width="5" height="5" />
+  <text class="t" x="26" y="20.5">numpy</text>
 </g>
-<g class="fade" style="animation-delay:0.32s" transform="translate(397.7 0.5)">
-  <rect class="b" width="67.8" height="35" rx="6" />
-  <rect class="a" x="14" y="15" width="5" height="5" />
-  <text class="t" x="28" y="22.5">aws</text>
+<g class="fade" style="animation-delay:0.32s" transform="translate(373.2 0)">
+  <rect class="b" width="63.8" height="32" rx="6" />
+  <rect class="a" x="12" y="13.5" width="5" height="5" />
+  <text class="t" x="26" y="20.5">aws</text>
 </g>
-<g class="fade" style="animation-delay:0.40s" transform="translate(475.5 0.5)">
-  <rect class="b" width="85.0" height="35" rx="6" />
-  <rect class="a" x="14" y="15" width="5" height="5" />
-  <text class="t" x="28" y="22.5">shell</text>
+<g class="fade" style="animation-delay:0.40s" transform="translate(445.0 0)">
+  <rect class="b" width="81.0" height="32" rx="6" />
+  <rect class="a" x="12" y="13.5" width="5" height="5" />
+  <text class="t" x="26" y="20.5">shell</text>
 </g>
 </svg>

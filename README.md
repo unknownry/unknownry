@@ -1,4 +1,6 @@
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/header-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
   <img alt="Zakariyae Heddad. Data Science and Cloud Computing, ENSAO. Something's charging." src="assets/header-dark.svg" width="100%">
@@ -23,9 +25,11 @@ Skilled enough.
 #### stack
 
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/stack-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img alt="Stack: Python, PyTorch, pandas, NumPy, AWS, shell" src="assets/stack-dark.svg" height="36">
+  <img alt="Stack: Python, PyTorch, pandas, NumPy, AWS, shell" src="assets/stack-dark.svg">
 </picture>
 
 #### on the grid
