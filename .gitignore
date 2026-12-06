@@ -6,3 +6,5 @@ node_modules/
 .impeccable/reference/
 .playwright-mcp/
 .impeccable/surfaces/
+PRODUCT.md
+DESIGN.md
