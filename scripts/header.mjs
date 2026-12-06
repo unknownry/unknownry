@@ -107,4 +107,39 @@ for (const [name, c] of Object.entries(themes)) {
   writeFileSync(new URL(`../assets/linkedin-${name}.svg`, import.meta.url), button(c, "linkedin"));
 }
 
-console.log("wrote header and linkedin svgs (dark, light)");
+// tech stack: one row of chips, same look as the buttons
+const stack = ["python", "torch", "pandas", "numpy", "aws", "shell"];
+
+function chips(c, labels) {
+  const gap = 10;
+  let x = 0.5;
+  const items = labels.map((label, i) => {
+    const w = 28 + label.length * 8.6 + 14;
+    const g = `<g class="fade" style="animation-delay:${(i * 0.08).toFixed(2)}s" transform="translate(${x.toFixed(1)} 0.5)">
+  <rect class="b" width="${w.toFixed(1)}" height="35" rx="6" />
+  <rect class="a" x="14" y="15" width="5" height="5" />
+  <text class="t" x="28" y="22.5">${label}</text>
+</g>`;
+    x += w + gap;
+    return g;
+  });
+  const W = Math.ceil(x - gap + 0.5);
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} 36" width="${W}" height="36" role="img" aria-label="stack: ${labels.join(", ")}">
+<style>
+  .b { fill: none; stroke: ${c.faint}; }
+  .t { font: 400 14px ${mono}; fill: ${c.fg}; letter-spacing: 0.5px; }
+  .a { fill: ${c.accent}; }
+  .fade { opacity: 0; animation: in .6s cubic-bezier(.16,1,.3,1) forwards; }
+  @keyframes in { to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .fade { animation: none; opacity: 1; } }
+</style>
+${items.join("\n")}
+</svg>
+`;
+}
+
+for (const [name, c] of Object.entries(themes)) {
+  writeFileSync(new URL(`../assets/stack-${name}.svg`, import.meta.url), chips(c, stack));
+}
+
+console.log("wrote header, linkedin and stack svgs (dark, light)");

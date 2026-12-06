@@ -20,13 +20,13 @@ Skilled enough.
 
 ---
 
-#### now
+#### stack
 
-```text
-> studying     engineering, year 3
-> thinking     data, clouds, and the space between
-> charging     something. 99%
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img alt="Stack: Python, PyTorch, pandas, NumPy, AWS, shell" src="assets/stack-dark.svg" height="36">
+</picture>
 
 #### on the grid
 
