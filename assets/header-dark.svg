@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Zakariyae Heddad. Data Science and Cloud Computing, ENSAO. Something's charging.">
+<style>
+  .name { font: 600 64px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #e6edf3; letter-spacing: -1.5px; }
+  .sub { font: 400 21px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #8b949e; }
+  .mono { font: 400 15px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #8b949e; letter-spacing: 0.5px; }
+  .acc { fill: #5eead4; }
+  .grid line { stroke: #30363d; stroke-width: 1; stroke-dasharray: 2 6; }
+  .dots circle { fill: #8b949e; opacity: 0; animation: in .6s cubic-bezier(.16,1,.3,1) forwards; }
+  .fit { fill: none; stroke: #5eead4; stroke-width: 2.5; stroke-linecap: round;
+         stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 1.6s 1.4s cubic-bezier(.65,0,.35,1) forwards; }
+  .track { fill: #30363d; }
+  .bar { fill: #5eead4; transform-origin: 60px 0; transform: scaleX(0); animation: charge 2.6s .6s cubic-bezier(.16,1,.3,1) forwards; }
+  .cursor { fill: #5eead4; animation: blink 1s steps(1) infinite; }
+  .fade { opacity: 0; animation: in .8s cubic-bezier(.16,1,.3,1) forwards; }
+  @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @keyframes charge { to { transform: scaleX(.99); } }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .dots circle, .fade { animation: none; opacity: 1; }
+    .fit { animation: none; stroke-dashoffset: 0; }
+    .bar { animation: none; transform: scaleX(.99); }
+    .cursor { animation: none; }
+  }
+</style>
+<g class="grid"><line x1="640" x2="1150" y1="50" y2="50" /><line x1="640" x2="1150" y1="110" y2="110" /><line x1="640" x2="1150" y1="170" y2="170" /><line x1="640" x2="1150" y1="230" y2="230" /><line x1="640" x2="1150" y1="290" y2="290" /></g>
+<g class="dots"><circle cx="640.0" cy="282.5" r="2.6" style="animation-delay:0.38s" /><circle cx="652.6" cy="268.5" r="2.7" style="animation-delay:0.98s" /><circle cx="660.8" cy="268.5" r="3.5" style="animation-delay:0.85s" /><circle cx="669.1" cy="256.3" r="2.8" style="animation-delay:0.93s" /><circle cx="676.3" cy="248.0" r="3.5" style="animation-delay:0.66s" /><circle cx="685.7" cy="277.8" r="2.3" style="animation-delay:0.71s" /><circle cx="693.7" cy="272.4" r="3.4" style="animation-delay:0.79s" /><circle cx="701.6" cy="281.4" r="2.8" style="animation-delay:0.52s" /><circle cx="709.1" cy="255.3" r="2.3" style="animation-delay:0.48s" /><circle cx="714.5" cy="252.8" r="4.1" style="animation-delay:0.76s" /><circle cx="724.3" cy="278.2" r="2.1" style="animation-delay:0.45s" /><circle cx="731.2" cy="259.9" r="2.9" style="animation-delay:0.36s" /><circle cx="741.4" cy="235.8" r="2.8" style="animation-delay:0.53s" /><circle cx="747.8" cy="277.3" r="3.1" style="animation-delay:0.33s" /><circle cx="754.1" cy="243.7" r="2.8" style="animation-delay:0.62s" /><circle cx="761.7" cy="254.3" r="3.4" style="animation-delay:0.41s" /><circle cx="773.3" cy="246.8" r="3.9" style="animation-delay:0.85s" /><circle cx="779.5" cy="247.8" r="3.1" style="animation-delay:0.91s" /><circle cx="789.4" cy="237.4" r="3.6" style="animation-delay:0.43s" /><circle cx="795.1" cy="232.3" r="2.7" style="animation-delay:0.58s" /><circle cx="804.4" cy="258.1" r="2.2" style="animation-delay:1.05s" /><circle cx="807.8" cy="229.2" r="2.3" style="animation-delay:0.24s" /><circle cx="821.7" cy="210.2" r="3.4" style="animation-delay:0.31s" /><circle cx="826.2" cy="229.8" r="2.3" style="animation-delay:1.16s" /><circle cx="836.9" cy="241.4" r="3.9" style="animation-delay:1.15s" /><circle cx="844.1" cy="198.0" r="2.0" style="animation-delay:0.42s" /><circle cx="847.7" cy="177.8" r="3.4" style="animation-delay:0.40s" /><circle cx="859.9" cy="199.3" r="3.5" style="animation-delay:0.41s" /><circle cx="868.7" cy="175.2" r="2.8" style="animation-delay:1.13s" /><circle cx="871.8" cy="189.4" r="2.0" style="animation-delay:1.15s" /><circle cx="883.1" cy="209.3" r="2.0" style="animation-delay:1.14s" /><circle cx="888.2" cy="208.3" r="3.2" style="animation-delay:0.90s" /><circle cx="896.7" cy="149.2" r="2.5" style="animation-delay:0.77s" /><circle cx="903.3" cy="181.2" r="3.5" style="animation-delay:0.94s" /><circle cx="914.1" cy="121.8" r="2.2" style="animation-delay:1.16s" /><circle cx="919.7" cy="161.0" r="4.0" style="animation-delay:0.19s" /><circle cx="932.5" cy="161.5" r="4.2" style="animation-delay:1.20s" /><circle cx="939.7" cy="127.3" r="2.5" style="animation-delay:0.95s" /><circle cx="948.4" cy="119.7" r="2.5" style="animation-delay:0.60s" /><circle cx="956.4" cy="124.2" r="2.8" style="animation-delay:0.83s" /><circle cx="963.4" cy="106.0" r="3.6" style="animation-delay:0.62s" /><circle cx="968.0" cy="101.9" r="4.2" style="animation-delay:1.24s" /><circle cx="978.7" cy="128.9" r="4.0" style="animation-delay:0.37s" /><circle cx="986.8" cy="82.1" r="3.1" style="animation-delay:0.76s" /><circle cx="995.5" cy="124.1" r="3.1" style="animation-delay:0.36s" /><circle cx="1001.4" cy="78.0" r="3.5" style="animation-delay:0.72s" /><circle cx="1010.1" cy="93.5" r="3.7" style="animation-delay:0.55s" /><circle cx="1019.3" cy="65.0" r="2.7" style="animation-delay:0.75s" /><circle cx="1023.8" cy="100.3" r="2.6" style="animation-delay:0.41s" /><circle cx="1034.7" cy="82.1" r="2.2" style="animation-delay:1.00s" /><circle cx="1043.7" cy="104.1" r="4.0" style="animation-delay:0.90s" /><circle cx="1052.5" cy="58.7" r="3.7" style="animation-delay:0.81s" /><circle cx="1059.0" cy="99.4" r="2.1" style="animation-delay:0.30s" /><circle cx="1062.9" cy="61.4" r="2.2" style="animation-delay:0.16s" /><circle cx="1074.2" cy="98.4" r="2.4" style="animation-delay:0.30s" /><circle cx="1079.6" cy="85.2" r="2.5" style="animation-delay:0.65s" /><circle cx="1092.6" cy="72.6" r="3.5" style="animation-delay:1.00s" /><circle cx="1096.7" cy="72.0" r="2.1" style="animation-delay:0.40s" /><circle cx="1107.3" cy="94.0" r="2.3" style="animation-delay:1.17s" /><circle cx="1113.4" cy="59.0" r="2.5" style="animation-delay:0.81s" /><circle cx="1119.2" cy="57.2" r="2.6" style="animation-delay:0.86s" /><circle cx="1129.6" cy="72.4" r="4.2" style="animation-delay:0.23s" /><circle cx="1136.7" cy="65.9" r="2.0" style="animation-delay:0.16s" /><circle cx="1144.7" cy="57.8" r="2.5" style="animation-delay:1.17s" /></g>
+<path class="fit" d="M640.0 267.8 L648.5 267.5 L657.0 267.0 L665.5 266.6 L674.0 266.0 L682.5 265.4 L691.0 264.7 L699.5 263.8 L708.0 262.9 L716.5 261.8 L725.0 260.5 L733.5 259.1 L742.0 257.4 L750.5 255.5 L759.0 253.4 L767.5 250.9 L776.0 248.2 L784.5 245.1 L793.0 241.6 L801.5 237.8 L810.0 233.5 L818.5 228.8 L827.0 223.7 L835.5 218.2 L844.0 212.2 L852.5 205.8 L861.0 199.1 L869.5 192.1 L878.0 184.9 L886.5 177.5 L895.0 170.0 L903.5 162.5 L912.0 155.1 L920.5 147.9 L929.0 140.9 L937.5 134.2 L946.0 127.8 L954.5 121.8 L963.0 116.3 L971.5 111.2 L980.0 106.5 L988.5 102.2 L997.0 98.4 L1005.5 94.9 L1014.0 91.8 L1022.5 89.1 L1031.0 86.6 L1039.5 84.5 L1048.0 82.6 L1056.5 80.9 L1065.0 79.5 L1073.5 78.2 L1082.0 77.1 L1090.5 76.2 L1099.0 75.3 L1107.5 74.6 L1116.0 74.0 L1124.5 73.4 L1133.0 73.0 L1141.5 72.5 L1150.0 72.2" />
+<g class="fade">
+  <text class="mono" x="60" y="92">~/unknownry</text>
+  <text class="name" x="56" y="160">Zakariyae Heddad</text>
+  <text class="sub" x="60" y="200">Data Science &amp; Cloud Computing · ENSAO</text>
+</g>
+<g class="fade" style="animation-delay:.4s">
+  <rect class="track" x="60" y="250" width="300" height="3" />
+  <rect class="bar" x="60" y="250" width="300" height="3" />
+  <text class="mono" x="60" y="284">something's charging<tspan class="acc"> 99%</tspan><tspan class="cursor"> ▍</tspan></text>
+</g>
+</svg>
