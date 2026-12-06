@@ -8,6 +8,8 @@
 // Run: npm install && npm run build
 import { writeFileSync, mkdirSync } from "node:fs";
 import opentype from "opentype.js";
+import { siPython, siPytorch, siPandas, siNumpy, siGnubash } from "simple-icons";
+import mdi from "@iconify-json/mdi/icons.json" with { type: "json" };
 
 const font = opentype.loadSync(new URL("./fonts/Anton-Regular.ttf", import.meta.url).pathname.replace(/^\/([A-Z]:)/, "$1"));
 const UPM = font.unitsPerEm;
@@ -283,9 +285,20 @@ ${debris.join("")}
 }
 
 // ---------------------------------------------------------------------------
-// Stack: the tools set as words, split by silver slashes. Wraps into rows on phones.
+// Stack: each tool's logo beside its name, split by silver slashes. Wraps into
+// rows on phones. Logos are Simple Icons (CC0) and, for AWS, which Simple Icons
+// no longer carries, Material Design Icons (Apache 2.0), drawn in the ink colour.
 
-const stack = ["PYTHON", "TORCH", "PANDAS", "NUMPY", "AWS", "SHELL"];
+const mdiPath = (name) => mdi.icons[name].body.match(/ d="([^"]+)"/)[1];
+// box: the logo's visible bounds in its 24-unit source grid
+const stack = [
+  { word: "PYTHON", d: siPython.path, box: [0, 0, 24, 24] },
+  { word: "TORCH", d: siPytorch.path, box: [0, 0, 24, 24] },
+  { word: "PANDAS", d: siPandas.path, box: [0, 0, 24, 24] },
+  { word: "NUMPY", d: siNumpy.path, box: [0, 0, 24, 24] },
+  { word: "AWS", d: mdiPath("aws"), box: [1.9, 5.8, 20.3, 12.4] },
+  { word: "SHELL", d: siGnubash.path, box: [0, 0, 24, 24] },
+];
 
 function stackStrip(c, maxW, wordSize) {
   const gap = wordSize * 0.42, slash = wordSize * 0.3;
@@ -294,8 +307,11 @@ function stackStrip(c, maxW, wordSize) {
   const top = 18;
   let x = 0, row = 0, right = 0;
   const parts = [];
-  stack.forEach((w, i) => {
-    const ww = width(w, wordSize);
+  stack.forEach(({ word, d, box: [bx, by0, bw, bh] }, i) => {
+    // square logos fill the cap height; wide ones are capped by width
+    const k = Math.min(cap / bh, (cap * 1.25) / bw);
+    const iw = bw * k, ih = bh * k, iconGap = wordSize * 0.24;
+    const ww = iw + iconGap + width(word, wordSize);
     const sepW = i ? gap * 2 + slash : 0;
     if (x > 0 && x + sepW + ww > maxW) { x = 0; row++; }
     else if (i) {
@@ -303,12 +319,15 @@ function stackStrip(c, maxW, wordSize) {
       parts.push(`<path d="M${(sx).toFixed(1)} ${by.toFixed(1)}L${(sx + slash).toFixed(1)} ${(by - cap).toFixed(1)}" stroke="${c.silver}" stroke-width="2.5"/>`);
       x += sepW;
     }
-    parts.push(`<path d="${outline(w, x, top + row * rowH + cap, wordSize)}" fill="${c.ink}"/>`);
+    const base = top + row * rowH + cap;
+    const iy = base - cap / 2 - ih / 2;
+    parts.push(`<path d="${d}" fill="${c.ink}" transform="translate(${(x - bx * k).toFixed(2)} ${(iy - by0 * k).toFixed(2)}) scale(${k.toFixed(4)})"/>`);
+    parts.push(`<path d="${outline(word, x + iw + iconGap, base, wordSize)}" fill="${c.ink}"/>`);
     x += ww;
     right = Math.max(right, x);
   });
   const W = Math.ceil(right + 2), H = Math.ceil(top + row * rowH + cap + 34);
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Stack: ${stack.join(", ").toLowerCase()}">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Stack: ${stack.map((s) => s.word).join(", ").toLowerCase()}">
 ${parts.join("\n")}
 </svg>
 `;
