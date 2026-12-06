@@ -28,6 +28,12 @@
 
 <br>
 
+<img alt="A small game. Think of a number from 1 to 100. I'll find it in 7 questions." src="guess/svg/teaser.svg" width="100%">
+
+<a href="guess/1-100.md"><img alt="Start" src="guess/svg/start.svg" height="56"></a>
+
+<br>
+
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/unknownry/unknownry/output/grid-mobile-dark.svg">
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/unknownry/unknownry/output/grid-mobile-light.svg">

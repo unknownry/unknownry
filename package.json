@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/header.mjs"
+    "build": "node scripts/header.mjs && node scripts/guess.mjs"
   },
   "devDependencies": {
     "@iconify-json/mdi": "^1.2.3",
